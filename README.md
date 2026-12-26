@@ -52,6 +52,19 @@ ORDER
 
 Serial numbers restart at 0001 each day. Lines are CRLF, so Notepad shows them correctly.
 
+## The public site
+
+The same `docs/index.html` is published by GitHub Pages at
+<https://ruthwick2265.github.io/A9-Restaurant/>.
+
+Pages only serves static files, so there is no Node process behind it: the 3D stage,
+the menu and the cart all work, but **no order file is written**. Checkout there shows
+the slip with a Copy button and says so on screen. To get the text file, run the server
+locally as above.
+
+`docs/` is the web root for both - the local server serves it too, so there is only ever
+one copy of the page.
+
 ## Endpoints
 
 | Method | Path | What it does |
@@ -65,7 +78,7 @@ set its own price.
 
 ## Changing the menu
 
-The menu lives in one array near the top of the page script in `public/index.html`,
+The menu lives in one array near the top of the page script in `docs/index.html`,
 marked `var RAW = [`. Each row is `["section", vegFlag, "Dish name", price]` -
 `vegFlag` is `1` for vegetarian, `0` for non-veg. Sections are listed in `var CATS`
 just above it.
@@ -77,4 +90,4 @@ exactly, so that "Add to cart" picks up the right price.
 
 The footer has placeholders for the **phone number, full street address and opening
 hours** - they were not in the photographs, so nothing was invented. Search
-`add your number here` in `public/index.html`.
+`add your number here` in `docs/index.html`.

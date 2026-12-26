@@ -2,7 +2,8 @@
 'use strict';
 /*
  * A9 Restaurant - order server
- * No dependencies. Serves public/ and writes one text file per order into orders/.
+ * No dependencies. Serves docs/ (also the GitHub Pages web root) and writes one
+ * text file per order into orders/.
  *   node server.js            -> http://localhost:5173
  *   PORT=8080 node server.js
  */
@@ -12,7 +13,7 @@ const fsp  = require('node:fs/promises');
 const path = require('node:path');
 
 const ROOT     = __dirname;
-const PUBLIC   = path.join(ROOT, 'public');
+const PUBLIC   = path.join(ROOT, 'docs');   // also the GitHub Pages web root
 const ORDERS   = path.join(ROOT, 'orders');
 const PORT     = Number(process.env.PORT) || 5173;
 const MAX_BODY = 64 * 1024;
