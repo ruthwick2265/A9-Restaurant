@@ -1,0 +1,10 @@
+{
+  "name": "a9-restaurant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ordering site for A9 Restaurant - 3D dish stage, menu, cart, and an order slip written to a text file.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

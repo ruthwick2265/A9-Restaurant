@@ -1,0 +1,10 @@
+# Runtime output - real customer names and phone numbers end up here
+orders/*.txt
+!orders/.gitkeep
+
+# Logs
+*.log
+
+node_modules/
+.DS_Store
+Thumbs.db
